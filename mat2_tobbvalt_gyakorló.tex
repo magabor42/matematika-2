@@ -1,0 +1,693 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[magyar]{babel}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{geometry}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+
+\geometry{margin=2.2cm}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+
+\setlist[enumerate]{
+	itemsep=3pt,
+	topsep=3pt
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{Matematika}
+\fancyhead[R]{Többváltozós függvények}
+\fancyfoot[C]{\thepage}
+\setlength{\headheight}{15pt}
+
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\pd}[2]{\frac{\partial #1}{\partial #2}}
+\newcommand{\pdd}[2]{\frac{\partial^2 #1}{\partial #2^2}}
+\newcommand{\pdm}[3]{\frac{\partial^2 #1}
+	{\partial #2\partial #3}}
+\newcommand{\norm}[1]{\left\lVert #1\right\rVert}
+
+\newcounter{feladat}
+\newcommand{\feladat}{
+	\refstepcounter{feladat}
+	\subsection*{\thefeladat. feladat}
+}
+
+\begin{document}
+	
+	\begin{center}
+		{\LARGE\bfseries Többváltozós függvények}\\[6pt]
+		{\large Gyakorlófeladatok}
+	\end{center}
+	
+	% ============================================================
+	\section{Értelmezési tartomány}
+	% ============================================================
+	
+	\feladat
+	
+	Határozzuk meg és ábrázoljuk az alábbi
+	függvény értelmezési tartományát!
+	\[
+	f(x,y)=\sqrt{9-x^2-y^2}.
+	\]
+	
+	% ------------------------------------------------------------
+	
+	\feladat
+	
+	Határozzuk meg és ábrázoljuk az alábbi
+	függvény értelmezési tartományát!
+	\[
+	f(x,y)=\ln(y-x^2)+\sqrt{4-y}.
+	\]
+	
+	% ------------------------------------------------------------
+	
+	\feladat
+	
+	Határozzuk meg és ábrázoljuk az alábbi
+	függvény értelmezési tartományát!
+	\[
+	f(x,y)=\frac{\sqrt{x+y-1}}{x-y}.
+	\]
+	
+	% ------------------------------------------------------------
+	
+	\feladat
+	
+	Határozzuk meg és ábrázoljuk az alábbi
+	függvény értelmezési tartományát!
+	\[
+	f(x,y)=
+	\ln(x^2+y^2-1)+\sqrt{9-x^2-y^2}.
+	\]
+	
+	% ============================================================
+	\section{Szintvonalak}
+	% ============================================================
+	
+	\feladat
+	
+	Határozzuk meg és ábrázoljuk az
+	\[
+	f(x,y)=x^2+y^2
+	\]
+	függvény
+	\[
+	k=0,\quad 1,\quad 4,\quad 9
+	\]
+	értékekhez tartozó szintvonalait,
+	illetve szinthalmazait!
+	
+	% ------------------------------------------------------------
+	
+	\feladat
+	
+	Határozzuk meg és ábrázoljuk az
+	\[
+	f(x,y)=x^2+4y^2
+	\]
+	függvény
+	\[
+	k=1,\quad 4,\quad 9
+	\]
+	értékekhez tartozó szintvonalait!
+	
+	% ------------------------------------------------------------
+	
+	\feladat
+	
+	Határozzuk meg és ábrázoljuk az
+	\[
+	f(x,y)=x^2-y^2
+	\]
+	függvény
+	\[
+	k=-4,\quad -1,\quad 0,\quad 1,\quad 4
+	\]
+	értékekhez tartozó szintvonalait!
+	
+	% ------------------------------------------------------------
+	
+	\feladat
+	
+	Határozzuk meg és ábrázoljuk az
+	\[
+	f(x,y)=y-x^2
+	\]
+	függvény
+	\[
+	k=-2,\quad 0,\quad 2
+	\]
+	értékekhez tartozó szintvonalait!
+	
+	% ============================================================
+	\section{Parciális deriváltak}
+	% ============================================================
+	
+	A parciális deriváltak jelölésére használjuk
+	az alábbi jelöléseket:
+	\[
+	\pd{f}{x},
+	\qquad
+	\pd{f}{y},
+	\qquad
+	\pdd{f}{x},
+	\qquad
+	\pdd{f}{y},
+	\qquad
+	\pdm{f}{x}{y},
+	\qquad
+	\pdm{f}{y}{x}.
+	\]
+	
+	% ------------------------------------------------------------
+	
+	\feladat
+	
+	Határozzuk meg az
+	\[
+	f(x,y)=3x^2y-2xy^3+5y^2-4x
+	\]
+	függvény összes első- és másodrendű
+	parciális deriváltját!
+	
+	% ------------------------------------------------------------
+	
+	\feladat
+	
+	Legyen
+	\[
+	f(x,y)=e^{xy}+\ln(x^2+y^2).
+	\]
+	
+	\begin{enumerate}[label=\alph*)]
+		\item Határozzuk meg a függvény
+		értelmezési tartományát!
+		
+		\item Határozzuk meg az elsőrendű
+		parciális deriváltakat!
+		
+		\item Számítsuk ki az elsőrendű
+		parciális deriváltak értékét
+		az $(1,1)$ pontban!
+	\end{enumerate}
+	
+	% ------------------------------------------------------------
+	
+	\feladat
+	
+	Határozzuk meg az
+	\[
+	f(x,y)=\sin(xy)+x^2e^y
+	\]
+	függvény összes első- és másodrendű
+	parciális deriváltját!
+	
+	% ------------------------------------------------------------
+	
+	\feladat
+	
+	Határozzuk meg az
+	\[
+	f(x,y)=\frac{x}{1+y^2}
+	\]
+	függvény összes első- és másodrendű
+	parciális deriváltját!
+	
+	% ============================================================
+	\section{Gradiens és iránymenti derivált}
+	% ============================================================
+	
+	Az iránymenti deriváltaknál a deriválás
+	helyét és irányát az alábbi oszlopvektorokkal
+	jelöljük:
+	\[
+	v_0=
+	\begin{pmatrix}
+		x_0\\y_0
+	\end{pmatrix},
+	\qquad
+	c=
+	\begin{pmatrix}
+		c_1\\c_2
+	\end{pmatrix},
+	\qquad
+	\norm{c}=1.
+	\]
+	
+	Az $f$ függvény $v_0$ pontbeli,
+	$c$ irányú iránymenti deriváltjának
+	jelölése:
+	\[
+	f'(v_0;c).
+	\]
+	
+	Amennyiben az irányt nem egységnyi
+	hosszúságú vektor adja meg,
+	a számítás előtt normalizáljuk azt!
+	
+	% ------------------------------------------------------------
+	
+	\feladat
+	
+	Legyen
+	\[
+	f(x,y)=x^2+2xy+3y^2.
+	\]
+	
+	\begin{enumerate}[label=\alph*)]
+		\item Határozzuk meg a függvény
+		gradiensét!
+		
+		\item Számítsuk ki a gradiens értékét
+		a
+		\[
+		v_0=
+		\begin{pmatrix}
+			1\\2
+		\end{pmatrix}
+		\]
+		pontban!
+		
+		\item Számítsuk ki az $f'(v_0;c)$
+		iránymenti deriváltat, ahol $c$ a
+		\[
+		w=
+		\begin{pmatrix}
+			3\\4
+		\end{pmatrix}
+		\]
+		vektor által meghatározott
+		egységvektor!
+	\end{enumerate}
+	
+	% ------------------------------------------------------------
+	
+	\feladat
+	
+	Legyen
+	\[
+	f(x,y)=x^2+y^2,
+	\]
+	valamint
+	\[
+	v_0=
+	\begin{pmatrix}
+		1\\2
+	\end{pmatrix},
+	\qquad
+	c=
+	\frac{1}{\sqrt{5}}
+	\begin{pmatrix}
+		2\\-1
+	\end{pmatrix}.
+	\]
+	
+	Számítsuk ki az $f'(v_0;c)$
+	iránymenti deriváltat!
+	
+	\begin{enumerate}[label=\alph*)]
+		\item Közvetlenül az iránymenti
+		derivált definíciójából.
+		
+		\item A gradiens segítségével.
+	\end{enumerate}
+	
+	% ------------------------------------------------------------
+	
+	\feladat
+	
+	Legyen
+	\[
+	f(x,y)=xe^y+y^2,
+	\qquad
+	v_0=
+	\begin{pmatrix}
+		2\\0
+	\end{pmatrix}.
+	\]
+	
+	Határozzuk meg:
+	
+	\begin{enumerate}[label=\alph*)]
+		\item A függvény gradiensét és annak
+		értékét a $v_0$ pontban!
+		
+		\item A legnagyobb növekedés
+		$c_{\max}$ irányát és az ahhoz
+		tartozó
+		\[
+		f'(v_0;c_{\max})
+		\]
+		iránymenti deriváltat!
+		
+		\item A legnagyobb csökkenés
+		$c_{\min}$ irányát és az ahhoz
+		tartozó
+		\[
+		f'(v_0;c_{\min})
+		\]
+		iránymenti deriváltat!
+		
+		\item Azokat a $c$ egységvektorokat,
+		amelyekre
+		\[
+		f'(v_0;c)=0.
+		\]
+	\end{enumerate}
+	
+	% ------------------------------------------------------------
+	
+	\feladat
+	
+	Legyen
+	\[
+	f(x,y)=\ln(x^2+y^2).
+	\]
+	
+	Számítsuk ki az $A=(1,1)$ pontbeli
+	iránymenti deriváltat a $B=(4,5)$
+	pont felé mutató irányban!
+	
+	% ------------------------------------------------------------
+	
+	\feladat
+	
+	Legyen
+	\[
+	f(x,y)=x^2+2y^2,
+	\qquad
+	v_0=
+	\begin{pmatrix}
+		1\\1
+	\end{pmatrix}.
+	\]
+	
+	Határozzuk meg az összes olyan
+	$c\in\R^2$ egységvektort, amelyre
+	\[
+	f'(v_0;c)=2.
+	\]
+	
+	% ============================================================
+	\section{Érintősík meghatározása}
+	% ============================================================
+	
+	Az alábbi feladatokban írjuk fel a
+	függvény grafikonjának egyenletét
+	implicit alakban:
+	\[
+	F(x,y,z)=f(x,y)-z=0.
+	\]
+	
+	Az érintősík meghatározásához először
+	számítsuk ki az érintési pontban
+	a sík normálvektorát az $F$ függvény
+	gradiensének segítségével, majd írjuk fel
+	a sík egyenletét!
+	
+	% ------------------------------------------------------------
+	
+	\feladat
+	
+	Határozzuk meg az
+	\[
+	f(x,y)=x^2+y^2
+	\]
+	függvény grafikonjához tartozó
+	érintősík egyenletét az $(1,2)$
+	pont felett!
+	
+	\begin{enumerate}[label=\alph*)]
+		\item Határozzuk meg a felület
+		érintési pontját!
+		
+		\item Írjuk fel a felület
+		implicit egyenletét!
+		
+		\item Határozzuk meg az érintősík
+		egy normálvektorát!
+		
+		\item Írjuk fel az érintősík
+		egyenletét!
+	\end{enumerate}
+	
+	% ------------------------------------------------------------
+	
+	\feladat
+	
+	Határozzuk meg az
+	\[
+	f(x,y)=xe^y+y^2
+	\]
+	függvény grafikonjához tartozó
+	érintősík egyenletét a
+	\[
+	P_0=(2,0,2)
+	\]
+	pontban!
+	
+	% ------------------------------------------------------------
+	
+	\feladat
+	
+	Legyen
+	\[
+	f(x,y)=\sqrt{16-x^2-y^2}.
+	\]
+	
+	\begin{enumerate}[label=\alph*)]
+		\item Határozzuk meg a függvény
+		grafikonjához tartozó érintősík
+		egyenletét a $(2,2)$ pont felett!
+		
+		\item Az érintősík segítségével
+		adjunk közelítő értéket az
+		\[
+		f(2.1,1.9)
+		\]
+		függvényértékre!
+		
+		\item Számítsuk ki a pontos
+		függvényértéket és a közelítés
+		abszolút hibáját!
+	\end{enumerate}
+	
+	% ============================================================
+	\section{Hesse-mátrix}
+	% ============================================================
+	
+	% ------------------------------------------------------------
+	
+	\feladat
+	
+	Legyen
+	\[
+	f(x,y)=2x^2+2xy+2y^2.
+	\]
+	
+	\begin{enumerate}[label=\alph*)]
+		\item Határozzuk meg a függvény
+		első- és másodrendű parciális
+		deriváltjait!
+		
+		\item Határozzuk meg a függvény
+		Hesse-mátrixát!
+		
+		\item Számítsuk ki a Hesse-mátrix
+		sajátértékeit!
+		
+		\item A sajátértékek előjele alapján
+		határozzuk meg a Hesse-mátrix
+		definitását!
+	\end{enumerate}
+	
+	% ------------------------------------------------------------
+	
+	\feladat
+	
+	Legyen
+	\[
+	f(x,y)=x^3+2xy+y^3.
+	\]
+	
+	\begin{enumerate}[label=\alph*)]
+		\item Határozzuk meg a függvény
+		Hesse-mátrixát!
+		
+		\item Számítsuk ki a Hesse-mátrixot
+		az alábbi pontokban:
+		\[
+		v_1=
+		\begin{pmatrix}
+			1\\1
+		\end{pmatrix},
+		\qquad
+		v_2=
+		\begin{pmatrix}
+			-1\\-1
+		\end{pmatrix},
+		\qquad
+		v_3=
+		\begin{pmatrix}
+			1\\-1
+		\end{pmatrix}.
+		\]
+		
+		\item Határozzuk meg a kapott
+		Hesse-mátrixok sajátértékeit!
+		
+		\item A sajátértékek előjele alapján
+		vizsgáljuk meg a Hesse-mátrix
+		definitását mindhárom pontban!
+	\end{enumerate}
+	
+	% ============================================================
+	\section{Lokális szélsőértékek vizsgálata}
+	% ============================================================
+	
+	A következő feladatokban a lokális
+	szélsőértékek vizsgálatát a Hesse-mátrix
+	sajátértékeinek segítségével végezzük el!
+	
+	A vizsgálat során:
+	
+	\begin{enumerate}
+		\item Határozzuk meg a függvény
+		értelmezési tartományát!
+		
+		\item Határozzuk meg az elsőrendű
+		parciális deriváltakat és a gradienst!
+		
+		\item Keressük meg a stacionárius
+		pontokat a
+		\[
+		\nabla f(v_0)=0
+		\]
+		egyenlet megoldásával!
+		
+		\item Határozzuk meg a függvény
+		Hesse-mátrixát!
+		
+		\item Számítsuk ki a Hesse-mátrix
+		sajátértékeit a stacionárius pontokban!
+		
+		\item A sajátértékek előjele alapján
+		osztályozzuk a stacionárius pontokat!
+		
+		\item Határozzuk meg a lokális
+		szélsőértékeket, valamint a
+		nyeregpontokban felvett
+		függvényértékeket!
+	\end{enumerate}
+	
+	% ------------------------------------------------------------
+	
+	\feladat
+	
+	Határozzuk meg az
+	\[
+	f(x,y)=x^2+xy+y^2-4x-5y
+	\]
+	függvény lokális szélsőértékeit!
+	
+	% ------------------------------------------------------------
+	
+	\feladat
+	
+	Határozzuk meg az
+	\[
+	f(x,y)=-2x^2+2xy-2y^2+6x
+	\]
+	függvény lokális szélsőértékeit!
+	
+	% ------------------------------------------------------------
+	
+	\feladat
+	
+	Határozzuk meg az
+	\[
+	f(x,y)=x^3-3x+y^3-3y
+	\]
+	függvény lokális szélsőértékeit és
+	nyeregpontjait!
+	
+	% ------------------------------------------------------------
+	
+	\feladat
+	
+	Határozzuk meg az
+	\[
+	f(x,y)=(x^2+y^2)e^{-y}
+	\]
+	függvény lokális szélsőértékeit és
+	nyeregpontjait!
+	
+	% ------------------------------------------------------------
+	
+	\feladat
+	
+	Határozzuk meg az
+	\[
+	f(x,y)=x^4+y^4-4xy
+	\]
+	függvény lokális szélsőértékeit és
+	nyeregpontjait!
+	
+	% ------------------------------------------------------------
+	
+	\feladat
+	
+	Vizsgáljuk meg az alábbi függvények
+	lokális szélsőértékeit az origóban!
+	
+	\begin{enumerate}[label=\alph*)]
+		\item
+		\[
+		f(x,y)=x^4+y^4.
+		\]
+		
+		\item
+		\[
+		g(x,y)=-x^4-y^4.
+		\]
+		
+		\item
+		\[
+		h(x,y)=x^4-y^4.
+		\]
+	\end{enumerate}
+	
+	Mindhárom függvény esetén:
+	
+	\begin{enumerate}
+		\item Ellenőrizzük, hogy az origó
+		stacionárius pont-e!
+		
+		\item Határozzuk meg a Hesse-mátrixot
+		az origóban!
+		
+		\item Számítsuk ki a Hesse-mátrix
+		sajátértékeit!
+		
+		\item Mit állapíthatunk meg a
+		sajátértékek segítségével?
+		
+		\item Amennyiben a Hesse-mátrix
+		vizsgálata nem ad egyértelmű választ,
+		a függvény viselkedésének közvetlen
+		vizsgálatával döntsük el, hogy
+		az origó lokális minimumhely,
+		lokális maximumhely vagy nyeregpont!
+	\end{enumerate}
+	
+\end{document}
